@@ -1,6 +1,12 @@
 {
  "videos": [
   {
+   "id": "SSox7VsIv2Y",
+   "title": "Strange Holes and Metallic Dunes: New Discoveries on Mars",
+   "channel": "Anton Petrov",
+   "published": "2026-11-28T22:00:05+00:00"
+  },
+  {
    "id": "bsiHFINn-Yk",
    "title": "How NASA Is Training Astronauts To Land On The Moon",
    "channel": "Scott Manley",
@@ -197,12 +203,6 @@
    "title": "What Happened to SpaceX Starship 42",
    "channel": "Fraser Cain",
    "published": "2026-11-20T22:08:45+00:00"
-  },
-  {
-   "id": "UOaOeAOnr6w",
-   "title": "Earth Just Captured a New Mini-Moon, Here’s What We Know",
-   "channel": "Anton Petrov",
-   "published": "2026-11-20T22:00:32+00:00"
   },
   {
    "id": "r9ELguzgvt8",
@@ -487,5 +487,5 @@
    "published": "2026-06-10T16:38:28+00:00"
   }
  ],
- "updated": "2026-11-28T20:01:37+00:00"
+ "updated": "2026-11-29T07:27:01+00:00"
 }
