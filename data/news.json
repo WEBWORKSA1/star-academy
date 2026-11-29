@@ -1,6 +1,22 @@
 {
  "articles": [
   {
+   "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
+   "site": "NASA",
+   "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sund",
+   "published": "2026-11-29T20:17:39Z"
+  },
+  {
+   "title": "What’s Happening in Space Policy November 29-December 5, 2026",
+   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/",
+   "image": "https://spacepolicyonline.com/wp-content/uploads/2026/11/House-2027-schedule-266x300.jpg",
+   "site": "SpacePolicyOnline.com",
+   "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]",
+   "published": "2026-11-29T18:38:06Z"
+  },
+  {
    "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
    "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
    "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
@@ -79,23 +95,7 @@
    "site": "NASASpaceflight",
    "summary": "Stoke Space’s Nova Pathfinder is moving toward an early 2027 inaugural launch following the arrival…\nThe post Stoke Space’s Nova Pathfinder booster arrives at SLC-14 ahead of 2027 debut appeared first on NASASpaceFlight.com.",
    "published": "2026-11-27T14:52:40Z"
-  },
-  {
-   "title": "Hundreds of ArianeGroup Workers Strike in Bremen",
-   "url": "https://europeanspaceflight.com/hundreds-of-arianegroup-workers-strike-in-bremen/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Hundreds-of-ArianeGroup-Workers-Strike-in-Bremen.webp",
-   "site": "European Spaceflight",
-   "summary": "Nearly 650 employees at ArianeGroup’s facility in Bremen, Germany, participated in a 24-hour strike on 24 November. The facility is responsible for the production of Ariane 6 upper stages. In a statement published on 24 November, German trade union IG Metall announced that nearly 39,000 employees at 22 facilities across northern Germany had participated in […]\nThe post Hundreds of ArianeGroup Work",
-   "published": "2026-11-27T14:32:07Z"
-  },
-  {
-   "title": "NASA’s NG-25 Mission to Launch Pioneering Space Crops Research",
-   "url": "https://science.nasa.gov/science-research/biological-physical-sciences/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
-   "image": "https://images-assets.nasa.gov/image/jsc2026e415098/jsc2026e415098~large.jpg",
-   "site": "NASA",
-   "summary": "NASA experiments, including a first-of-its-kind space crop production system, will travel to the International Space Station aboard Northrop Grumman’s 25th Commercial Resupply Services mission for the agency. Investigations from NASA’s Biological and Physical Sciences Division will advance research that benefits life on Earth and future exploration, expanding knowledge of space crops and human hea",
-   "published": "2026-11-27T14:22:00Z"
   }
  ],
- "updated": "2026-11-29T07:27:01+00:00"
+ "updated": "2026-11-29T20:30:18+00:00"
 }
