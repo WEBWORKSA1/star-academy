@@ -1,14 +1,6 @@
 {
  "launches": [
   {
-   "name": "Kinetica 1 | Unknown Payload",
-   "net": "2026-12-01T01:45:00Z",
-   "provider": "CAS Space",
-   "location": "Haiyang Oriental Spaceport",
-   "status": "Go",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/zhongke-1a_image_20220912002218.png"
-  },
-  {
    "name": "Kuaizhou 11 | Unknown Payload",
    "net": "2026-12-02T11:55:00Z",
    "provider": "ExPace",
@@ -18,10 +10,10 @@
   },
   {
    "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-02T20:30:00Z",
+   "net": "2026-12-03T20:16:00Z",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA",
-   "status": "TBC",
+   "status": "Go",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
   },
   {
@@ -31,6 +23,14 @@
    "location": "Cape Canaveral SFS, FL, USA",
    "status": "Go",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | OneWeb 21",
+   "net": "2026-12-06T15:44:00Z",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA",
+   "status": "TBC",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg"
   },
   {
    "name": "Long March 12 | SatNet LEO Group TBD?",
@@ -73,29 +73,29 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
   },
   {
-   "name": "Falcon 9 Block 5 | OneWeb 21",
+   "name": "Falcon 9 Block 5 | Starlink Group 15-21",
    "net": "2026-12-31T00:00:00Z",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA",
    "status": "TBD",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg"
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
   },
   {
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer D",
+   "name": "Vega-C | IRIDE 1",
    "net": "2026-12-31T00:00:00Z",
-   "provider": "SpaceX",
-   "location": "Cape Canaveral SFS, FL, USA",
+   "provider": "Avio S.p.A",
+   "location": "Guiana Space Centre, French Guiana",
    "status": "TBD",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg"
   },
   {
-   "name": "Falcon 9 Block 5 | SDA Tranche 2 Transport Layer E",
+   "name": "Electron | BlackSky Gen-3 6",
    "net": "2026-12-31T00:00:00Z",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA",
+   "provider": "Rocket Lab",
+   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
    "status": "TBD",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
   }
  ],
- "updated": "2026-11-30T08:20:59+00:00"
+ "updated": "2026-12-01T02:02:12+00:00"
 }
