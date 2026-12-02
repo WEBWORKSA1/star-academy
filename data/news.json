@@ -1,6 +1,86 @@
 {
  "articles": [
   {
+   "title": "NASA Launches Foundation Model to Support Medical Research",
+   "url": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/ai-for-science/iss-7.jpeg",
+   "site": "NASA",
+   "summary": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+   "published": "2026-12-01T20:00:48Z"
+  },
+  {
+   "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+   "url": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/europa-clipper/images/1-Clipper_EGA_still.jpg",
+   "site": "NASA",
+   "summary": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth, one of the year’s best meteor showers lights up the night, and a supermoon closes […]",
+   "published": "2026-12-01T17:00:05Z"
+  },
+  {
+   "title": "Hubble Spots Sea of Stars",
+   "url": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/55673381894-ff4ac25433-o.jpg",
+   "site": "NASA",
+   "summary": "An expanse of stars gleams in a rainbow of colors in this Nov. 25, 2026, image from NASA’s Hubble Space Telescope. This image, along with two others, focuses on an area of sky toward the galactic bulge, a densely packed, spherical region of stars that surrounds the center of a galaxy’s disk. These Hubble observations […]",
+   "published": "2026-12-01T16:13:32Z"
+  },
+  {
+   "title": "Germany-based Isar Aerospace announces plans for reusable heavy-lift rocket",
+   "url": "https://spaceflightnow.com/2026/12/01/germany-based-isar-aerospace-announces-plans-for-reusable-heavy-lift-rocket/",
+   "image": "https://spaceflightnow.com/wp-content/uploads/2026/11/20261130-Spectrum-Super-Heavy.png",
+   "site": "Spaceflight Now",
+   "summary": "The planned launcher was unveiled alongside infrastructure investments to support the ramp up of production of the company’s small-lift Spectrum rockets. ",
+   "published": "2026-12-01T15:47:48Z"
+  },
+  {
+   "title": "What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists",
+   "url": "https://spacenews.com/what-buyers-see-on-a-phone-a-study-of-2593-company-websites-from-space-industry-exhibitor-and-member-lists/",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/12/osom-logo-square.png?fit=1024%2C1024&ssl=1",
+   "site": "SpaceNews",
+   "summary": "\nA buyer may spot a supplier’s name on a space-industry exhibitor list, open its homepage on a phone and later search for the company. Osom Studio measured what that buyer […]\nThe post What buyers see on a phone: a study of 2,593 company websites from space-industry exhibitor and member lists appeared first on SpaceNews.",
+   "published": "2026-12-01T15:45:53Z"
+  },
+  {
+   "title": "Starship V3 build and test timelines point toward rapid cadence",
+   "url": "https://www.nasaspaceflight.com/2026/12/starship-v3-build-timelines/",
+   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/Ship-39-in-Starfactory-before-rolling-to-Mega-Bay-2-1920x1082-1.jpg",
+   "site": "NASASpaceflight",
+   "summary": "With four Starship Version 3 (V3) flights now complete, SpaceX’s production line at Starbase is…\nThe post Starship V3 build and test timelines point toward rapid cadence appeared first on NASASpaceFlight.com.",
+   "published": "2026-12-01T15:44:49Z"
+  },
+  {
+   "title": "Swedish MPs Want to Send Astronaut to the Moon by 2036",
+   "url": "https://europeanspaceflight.com/swedish-mps-want-to-send-astronaut-to-the-moon-by-2036/",
+   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/12/Swedish-MPs-Want-to-Send-Astronaut-to-the-Moon-by-2036.webp",
+   "site": "European Spaceflight",
+   "summary": "Six members of Sweden’s Liberal Party have submitted a motion to the country’s parliament calling for the adoption of a national objective to send a Swedish astronaut to the Moon by 2036. The motion, submitted on 27 November, is part of a broader proposal that includes six motions aimed at strengthening Sweden’s position in the […]\nThe post Swedish MPs Want to Send Astronaut to the Moon by 2036 ap",
+   "published": "2026-12-01T13:22:30Z"
+  },
+  {
+   "title": "Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering",
+   "url": "https://spacenews.com/lockheed-martin-ventures-invests-in-proteus-space-to-advance-ai-enabled-autonomous-engineering/",
+   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PROTEUS-Space-blk-large-scaled.png?fit=734%2C1024&ssl=1",
+   "site": "SpaceNews",
+   "summary": "\nLOS ANGELES, Tuesday, Dec 1st, 2026 – Proteus Space today announced that Lockheed Martin Ventures has invested in the Company to support digital transformation of rapid custom spacecraft engineering. Proteus […]\nThe post Lockheed Martin Ventures Invests in Proteus Space to Advance AI Enabled Autonomous Engineering appeared first on SpaceNews.",
+   "published": "2026-12-01T11:00:00Z"
+  },
+  {
+   "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
+   "url": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/december/DimorphosDidymos_Hera_960.jpg",
+   "site": "NASA",
+   "summary": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. OriginalAnnotated Asteroids Didymos […]",
+   "published": "2026-12-01T05:05:00Z"
+  },
+  {
+   "title": "Nor’easter Churns Atlantic Waters",
+   "url": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
+   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/nor%E2%80%99easter-churns-atlantic-waters/stormsediment_tmo_20261118.jpg",
+   "site": "NASA",
+   "summary": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
+   "published": "2026-12-01T05:00:00Z"
+  },
+  {
    "title": "Launch Preview: Falcon 9 and Chinese rockets scheduled to fly during quiet week",
    "url": "https://www.nasaspaceflight.com/2026/11/launch-preview-113026/",
    "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/02/IMG_2706.jpeg",
@@ -15,87 +95,7 @@
    "site": "NASA",
    "summary": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov. 24, 2026. With its graceful spiral arms and central bar of stars, NGC 4394 closely resembles what astronomers think our home galaxy, the Milky Way, would look like if we were able […]",
    "published": "2026-11-30T16:16:57Z"
-  },
-  {
-   "title": "OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight.",
-   "url": "https://spacenews.com/ossie-from-in-house-technology-to-orbital-operations-uarx-space-validates-ten-homegrown-technologies-on-its-maiden-flight/",
-   "image": "https://i0.wp.com/spacenews.com/wp-content/uploads/2026/11/PIC_1_Master_1200x930_OSSIE-1.jpg?fit=1024%2C794&ssl=1",
-   "site": "SpaceNews",
-   "summary": "\nThe Spanish company’s orbital transfer vehicle has reached a major operational and technological milestone: ten internally developed components and systems have been validated in orbit, while the platform has successfully […]\nThe post OSSIE: From In-House Technology to Orbital Operations. UARX Space Validates Ten In-House Technologies on Its Maiden Flight. appeared first on SpaceNews.",
-   "published": "2026-11-30T14:00:00Z"
-  },
-  {
-   "title": "Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy",
-   "url": "https://www.nasaspaceflight.com/2026/11/isar-50-ton-reusable-spectrum-super-heavy/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/NSF-2026-11-30-12-53-32-791.jpg",
-   "site": "NASASpaceflight",
-   "summary": "Isar Aerospace has unveiled Spectrum Super Heavy, a 101-meter launch vehicle designed to deliver 50…\nThe post Isar Aerospace unveils 50-ton reusable Spectrum Super Heavy appeared first on NASASpaceFlight.com.",
-   "published": "2026-11-30T13:04:28Z"
-  },
-  {
-   "title": "Isar Aerospace Unveils Plans for Reusable Super Heavy Rocket",
-   "url": "https://europeanspaceflight.com/isar-aerospace-unveils-plans-for-reusable-super-heavy-rocket/",
-   "image": "https://europeanspaceflight.com/wp-content/uploads/2026/11/Isar-Aerospace-Unveils-Plans-for-Reusable-Super-Heavy-Rocket.webp",
-   "site": "European Spaceflight",
-   "summary": "German rocket builder Isar Aerospace has unveiled plans to develop a partially reusable super heavy-lift launch vehicle capable of delivering payloads of up to 50 tonnes to low Earth orbit. The company plans to launch the rocket for the first time in 2031. Announced on 30 November during the inauguration of the company’s new headquarters […]\nThe post Isar Aerospace Unveils Plans for Reusable Super",
-   "published": "2026-11-30T11:54:30Z"
-  },
-  {
-   "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/BeaverMoon_Keolin_3200.jpg",
-   "site": "NASA",
-   "summary": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Supermoon Before Star […]",
-   "published": "2026-11-30T05:05:00Z"
-  },
-  {
-   "title": "Alpenglow Bathes Himalayas in Gold",
-   "url": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/images/iotd/2026/alpenglow-bathes-himalayan-peaks-in-gold/ISS075-E-267074.jpg",
-   "site": "NASA",
-   "summary": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-   "published": "2026-11-30T05:01:00Z"
-  },
-  {
-   "title": "Pakistan’s First Astronaut Returns to Earth on Shenzhou-23",
-   "url": "https://spacepolicyonline.com/news/pakistans-first-astronaut-returns-to-earth-on-shenzhou-23/",
-   "image": "https://spacepolicyonline.com/wp-content/uploads/2026/11/Shenzhou-23-up-300x218.jpg",
-   "site": "SpacePolicyOnline.com",
-   "summary": "Pakistan’s first astronaut returned to Earth today after 5 days on China’s Tiangong space station. Muhammad Zeeshan Ali launched on Tuesday (EST) on Shenzhou-24 with two Chinese taikonauts and came […]",
-   "published": "2026-11-30T01:49:25Z"
-  },
-  {
-   "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-   "url": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-   "image": "https://www.nasa.gov/wp-content/uploads/2026/11/blog-cygnusxl-ng25-112926.jpg",
-   "site": "NASA",
-   "summary": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency’s Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman CRS-25. The company’s Cygnus XL spacecraft, carrying approximately 11,000 pounds of cargo to the orbiting laboratory, launched at 10:47 a.m. EST Sund",
-   "published": "2026-11-29T20:17:39Z"
-  },
-  {
-   "title": "What’s Happening in Space Policy November 29-December 5, 2026",
-   "url": "https://spacepolicyonline.com/news/whats-happening-in-space-policy-november-29-december-5-2026/",
-   "image": "https://spacepolicyonline.com/wp-content/uploads/2026/11/House-2027-schedule-266x300.jpg",
-   "site": "SpacePolicyOnline.com",
-   "summary": "Here is SpacePolicyOnline.com’s list of space policy events for the week of November 29-December 5, 2026 and any insight we can offer about them. The House and Senate are in […]",
-   "published": "2026-11-29T18:38:06Z"
-  },
-  {
-   "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
-   "url": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
-   "image": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/apod/apod/2026/november/barnard68v2_vlt_4000.jpg",
-   "site": "NASA",
-   "summary": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss   APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Barnard 68: Dark […]",
-   "published": "2026-11-29T05:05:00Z"
-  },
-  {
-   "title": "Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission",
-   "url": "https://www.nasaspaceflight.com/2026/11/crs-ng-25-launch/",
-   "image": "https://www.nasaspaceflight.com/wp-content/uploads/2026/11/49434950-EE62-4A33-9000-F8EB7398F185.jpeg",
-   "site": "NASASpaceflight",
-   "summary": "On Nov. 29, a SpaceX Falcon 9 rocket will loft Northrop Grumman’s Cygnus XL cargo…\nThe post Falcon 9 set to launch Cygnus XL to ISS on CRS NG-25 mission appeared first on NASASpaceFlight.com.",
-   "published": "2026-11-28T21:44:33Z"
   }
  ],
- "updated": "2026-12-01T02:02:12+00:00"
+ "updated": "2026-12-02T02:27:53+00:00"
 }

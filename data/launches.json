@@ -9,20 +9,20 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg"
   },
   {
-   "name": "Falcon 9 Block 5 | NROL-132",
-   "net": "2026-12-03T20:16:00Z",
-   "provider": "SpaceX",
-   "location": "Vandenberg SFB, CA, USA",
-   "status": "Go",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
-  },
-  {
    "name": "Falcon 9 Block 5 | CHORUS",
    "net": "2026-12-04T12:55:00Z",
    "provider": "SpaceX",
    "location": "Cape Canaveral SFS, FL, USA",
    "status": "Go",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-132",
+   "net": "2026-12-04T20:02:00Z",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA",
+   "status": "Go",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_on_slc_image_20241024165956.jpg"
   },
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
@@ -97,5 +97,5 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
   }
  ],
- "updated": "2026-12-01T02:02:12+00:00"
+ "updated": "2026-12-02T02:27:53+00:00"
 }
