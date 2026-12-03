@@ -1,14 +1,6 @@
 {
  "launches": [
   {
-   "name": "Kuaizhou 11 | Unknown Payload",
-   "net": "2026-12-02T11:55:00Z",
-   "provider": "ExPace",
-   "location": "Jiuquan Satellite Launch Center, People's Republic of China",
-   "status": "Go",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/kuaizhou_11_lif_image_20240520155835.jpg"
-  },
-  {
    "name": "Falcon 9 Block 5 | CHORUS",
    "net": "2026-12-04T12:55:00Z",
    "provider": "SpaceX",
@@ -39,6 +31,22 @@
    "location": "Wenchang Space Launch Site, People's Republic of China",
    "status": "TBC",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/cz-12_on_its_la_image_20241128132937.jpg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | NROL-53",
+   "net": "2026-12-10T13:50:00Z",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA",
+   "status": "TBC",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
+  },
+  {
+   "name": "Falcon 9 Block 5 | USSF-xxx (\"TH-4\")",
+   "net": "2026-12-13T00:20:00Z",
+   "provider": "SpaceX",
+   "location": "Vandenberg SFB, CA, USA",
+   "status": "TBC",
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20260816171423.jpg"
   },
   {
    "name": "Ariane 62 | Metop-SG B1",
@@ -87,15 +95,7 @@
    "location": "Guiana Space Centre, French Guiana",
    "status": "TBD",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg"
-  },
-  {
-   "name": "Electron | BlackSky Gen-3 6",
-   "net": "2026-12-31T00:00:00Z",
-   "provider": "Rocket Lab",
-   "location": "Rocket Lab Launch Complex 1, Mahia Peninsula, New Zealand",
-   "status": "TBD",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/electron_image_20190705175640.jpeg"
   }
  ],
- "updated": "2026-12-02T02:27:53+00:00"
+ "updated": "2026-12-03T07:18:36+00:00"
 }

@@ -1,6 +1,54 @@
 {
  "videos": [
   {
+   "id": "B2H0kO5pivM",
+   "title": "When Will The Voyagers Get Overtaken? [Q&A Livestream]",
+   "channel": "Fraser Cain",
+   "published": "2026-12-03T01:18:15+00:00"
+  },
+  {
+   "id": "XojJjm8djDQ",
+   "title": "The 55 Million Year Long Acoustic War Between Bats and Moths",
+   "channel": "Anton Petrov",
+   "published": "2026-12-02T22:00:19+00:00"
+  },
+  {
+   "id": "O7_YUh7aiOk",
+   "title": "This Quantum Theory Sounded Impossible. We Just Proved It.",
+   "channel": "Astrum",
+   "published": "2026-12-02T17:09:51+00:00"
+  },
+  {
+   "id": "OMGK9WWa2oM",
+   "title": "Unveiling Gaia’s biggest data release yet",
+   "channel": "ESA",
+   "published": "2026-12-02T15:22:43+00:00"
+  },
+  {
+   "id": "txHaW48cHg0",
+   "title": "Hear 20 000 pulsating stars across the Milky Way, as seen by Gaia",
+   "channel": "ESA",
+   "published": "2026-12-02T12:01:19+00:00"
+  },
+  {
+   "id": "_3pqiS2mtrI",
+   "title": "Hear stars move across the Milky Way, as seen by Gaia",
+   "channel": "ESA",
+   "published": "2026-12-02T12:00:18+00:00"
+  },
+  {
+   "id": "ke460IeOaFg",
+   "title": "Gaia’s new map of our galaxy and its neighbours",
+   "channel": "ESA",
+   "published": "2026-12-02T09:00:25+00:00"
+  },
+  {
+   "id": "sdqmf-ZuWJ4",
+   "title": "First Images from NASA's Nancy Grace Roman Space Telescope (Official NASA Broadcast)",
+   "channel": "NASA",
+   "published": "2026-12-01T22:03:24+00:00"
+  },
+  {
    "id": "5PEISeitI50",
    "title": "Gravity Was Just Used to Transmit a Message in Australia",
    "channel": "Anton Petrov",
@@ -17,12 +65,6 @@
    "title": "What's Up: December 2026 Skywatching Tips from NASA",
    "channel": "NASA JPL",
    "published": "2026-12-01T16:52:01+00:00"
-  },
-  {
-   "id": "B2H0kO5pivM",
-   "title": "When Will The Voyagers Get Overtaken? [Q&A Livestream]",
-   "channel": "Fraser Cain",
-   "published": "2026-12-01T16:27:57+00:00"
   },
   {
    "id": "XpiDbVL1pog",
@@ -139,12 +181,6 @@
    "published": "2026-11-26T12:19:12+00:00"
   },
   {
-   "id": "OMGK9WWa2oM",
-   "title": "Unveiling Gaia’s biggest data release yet",
-   "channel": "ESA",
-   "published": "2026-11-26T09:44:28+00:00"
-  },
-  {
    "id": "R-ypsGLpgIM",
    "title": "The Vera Rubin Observatory Just Solved a Decades Old Neptune Mystery",
    "channel": "Anton Petrov",
@@ -157,38 +193,14 @@
    "published": "2026-11-25T19:45:20+00:00"
   },
   {
-   "id": "GEF7skMzug4",
-   "title": "Hera sees Dimorphos orbiting Didymos from the south",
-   "channel": "ESA",
-   "published": "2026-11-25T19:30:31+00:00"
-  },
-  {
-   "id": "Cbn0CIfQFrs",
-   "title": "Hera sees Dimorphos orbiting Didymos from the north",
-   "channel": "ESA",
-   "published": "2026-11-25T19:30:30+00:00"
-  },
-  {
-   "id": "yPUISYM0kag",
-   "title": "Hera arrival at Didymos binary asteroids: from 270 280 km to 52 km away",
-   "channel": "ESA",
-   "published": "2026-11-25T17:30:30+00:00"
-  },
-  {
    "id": "5bTBN7nI62E",
    "title": "Why Is NASA’s Europa Clipper Coming Back to Earth?",
    "channel": "NASA JPL",
    "published": "2026-11-25T15:46:08+00:00"
   },
   {
-   "id": "LHBdl3EnVzc",
-   "title": "The Controversial Theory Behind Why Humans Can Swim and Run",
-   "channel": "Anton Petrov",
-   "published": "2026-11-24T22:00:29+00:00"
-  },
-  {
    "id": "sQUILVdbo4Y",
-   "title": "We Mapped the Invisible Universe. Something Doesn’t Add Up.",
+   "title": "The Universe Is Expanding Faster and Faster. But Something Doesn't Add Up.",
    "channel": "PBS Space Time",
    "published": "2026-11-24T21:30:16+00:00"
   },
@@ -257,12 +269,6 @@
    "title": "Cyberpunk Special | Q&A 477",
    "channel": "Fraser Cain",
    "published": "2026-11-19T23:12:27+00:00"
-  },
-  {
-   "id": "oPgE-ECuJEs",
-   "title": "Voyager 1 Light-Day Mission Update and Conversation",
-   "channel": "NASA",
-   "published": "2026-11-19T18:26:52+00:00"
   },
   {
    "id": "VyQR2yvLK8Q",
@@ -379,22 +385,10 @@
    "published": "2026-10-31T15:34:33+00:00"
   },
   {
-   "id": "dggmMflAGG8",
-   "title": "What happens to TIME in a black hole? (And why physicists can’t agree)",
-   "channel": "Dr. Becky",
-   "published": "2026-10-29T20:00:30+00:00"
-  },
-  {
    "id": "TOJAKmAk3NY",
    "title": "The Impossible Reality Inside a Spinning Black Hole",
    "channel": "Astrum",
    "published": "2026-10-29T17:00:36+00:00"
-  },
-  {
-   "id": "pZh5BWCNmmE",
-   "title": "Uranus: The Weirdest Planet in the Solar System",
-   "channel": "Astrum",
-   "published": "2026-10-27T16:59:08+00:00"
   },
   {
    "id": "6CWhJcMzP2E",
@@ -481,5 +475,5 @@
    "published": "2026-06-10T16:38:28+00:00"
   }
  ],
- "updated": "2026-12-02T02:27:53+00:00"
+ "updated": "2026-12-03T07:18:36+00:00"
 }
