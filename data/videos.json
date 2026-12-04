@@ -1,6 +1,12 @@
 {
  "videos": [
   {
+   "id": "ZsrJxAJLUyc",
+   "title": "The BepiColombo mission, explained",
+   "channel": "ESA",
+   "published": "2026-12-04T14:55:10+00:00"
+  },
+  {
    "id": "rL-0F4fVoXM",
    "title": "Planimal? Scientists Created a Plant-Animal Hybrid Cell (And It Survived)",
    "channel": "Anton Petrov",
@@ -203,12 +209,6 @@
    "title": "Progress 97 Cargo Ship Docking",
    "channel": "NASA",
    "published": "2026-11-26T12:19:12+00:00"
-  },
-  {
-   "id": "lGgcxqjEqCA",
-   "title": "Revealing Hera's first images of asteroid Dimorphos",
-   "channel": "ESA",
-   "published": "2026-11-25T19:45:20+00:00"
   },
   {
    "id": "5bTBN7nI62E",
@@ -481,5 +481,5 @@
    "published": "2026-06-10T16:38:28+00:00"
   }
  ],
- "updated": "2026-12-04T07:55:34+00:00"
+ "updated": "2026-12-04T20:50:00+00:00"
 }
