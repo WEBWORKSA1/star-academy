@@ -18,10 +18,10 @@
   },
   {
    "name": "Falcon 9 Block 5 | OneWeb 21",
-   "net": "2026-12-06T15:44:00Z",
+   "net": "2026-12-06T15:54:00Z",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA",
-   "status": "TBC",
+   "status": "Go",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_liftof_image_20241020164113.jpeg"
   },
   {
@@ -34,10 +34,10 @@
   },
   {
    "name": "Falcon 9 Block 5 | NROL-53",
-   "net": "2026-12-10T13:50:00Z",
+   "net": "2026-12-10T14:01:00Z",
    "provider": "SpaceX",
    "location": "Vandenberg SFB, CA, USA",
-   "status": "TBC",
+   "status": "Go",
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon_9_image_20230807133459.jpeg"
   },
   {
@@ -89,13 +89,13 @@
    "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/falcon2520925_image_20221009234147.png"
   },
   {
-   "name": "Vega-C | IRIDE 1",
+   "name": "Starship | Starlink Group 31-3 (Starship Flight 16)",
    "net": "2026-12-31T00:00:00Z",
-   "provider": "Avio S.p.A",
-   "location": "Guiana Space Centre, French Guiana",
+   "provider": "SpaceX",
+   "location": "SpaceX Starbase, TX, USA",
    "status": "TBD",
-   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/vega-c_image_20220713154437.jpg"
+   "image": "https://thespacedevs-prod.nyc3.digitaloceanspaces.com/media/images/starship_42_dur_image_20261118092530.jpeg"
   }
  ],
- "updated": "2026-12-03T07:18:36+00:00"
+ "updated": "2026-12-04T07:55:34+00:00"
 }
